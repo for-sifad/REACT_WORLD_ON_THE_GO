@@ -1,9 +1,12 @@
+import './Country.css'
+
 const Country = ({country}) => {
     return (
-        <div>
+        <div className='country'>
             <img src={country.flags.flags.png} alt={country.flags.flags.alt} />
-            <h2>Name: {country.name.common}</h2>
-            <h2>Population: {country.population.population}</h2>
+            <h4>Name: {country.name.common}</h4>
+            <h4>Population: {country.population.population}</h4>
+            <button>Visisted</button>
         </div>
     );
 };
