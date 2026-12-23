@@ -7,3 +7,15 @@
 .country-visited {
     background-color: brown;
 }
+
+h4 {
+    margin-bottom: -20px;
+}
+
+button {
+    margin-top: 40px;
+    font-size: 20px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+}
