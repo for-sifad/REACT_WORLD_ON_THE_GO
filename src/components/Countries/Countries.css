@@ -4,3 +4,9 @@
     margin-top: 40px;
     gap: 20px;
 }
+
+.images img {
+    margin-top: 24px;
+    width: 120px;
+    margin-left: 10px;
+}

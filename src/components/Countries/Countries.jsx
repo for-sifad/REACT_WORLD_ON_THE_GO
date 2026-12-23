@@ -18,8 +18,15 @@ const Countries = ({ countriesPromise }) => {
             <h2>Countries: {countries.length}</h2>
             <h2>Tota Visited: {visitedCountries.length}</h2>
             {
-                visitedCountries.map(visitedCountry => <li key={visitedCountry.cca3.cca3}>{visitedCountry.name.common}</li>)
+                visitedCountries.map(visitedCountry => <h4 key={visitedCountry.cca3.cca3}>{visitedCountry.name.common}</h4>)
             }
+
+            <div className="images">
+                {
+                visitedCountries.map((visitedCountry, index) => <img key={index} src={visitedCountry.flags.flags.png} alt={visitedCountry.flags.flags.alt}></img>)
+
+                }
+            </div>
             <div id="countries">
                 {
                     countries.map(country => <Country key={country.cca3.cca3} handleVisitedCountries={handleVisitedCountries} country={country}></Country>)
